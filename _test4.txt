@@ -1,4 +1,0 @@
-test content with YAML anchors
-name                     : &name "Junteng Liu"
-twitter:
-  username               : &twitter
